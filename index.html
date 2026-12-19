@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI会员导航 — AI大模型会员 · API中转站 可靠度排行</title>
-<meta name="description" content="AI会员导航收录全网贩卖 AI 大模型会员与 API 的网站：ChatGPT / Claude / Gemini 会员代充价格、国内 API 中转站倍率、国际 API 聚合平台，按可靠度逐项验证打分排序，每日复查更新。">
+<meta name="description" content="AI会员导航收录全网贩卖 AI 大模型会员与 API 的网站：ChatGPT / Claude / Gemini 会员代充价格、国内 API 中转站倍率、国际 API 聚合平台。可靠度排行、价格从低到高排行、按模型比价找最便宜，每日复查更新。">
 <meta name="keywords" content="ChatGPT Plus代充,Claude会员,AI会员,API中转站,GPT API,Claude API,中转站倍率,AI会员导航">
 <meta name="author" content="AI会员导航">
 <link rel="canonical" href="https://jxsite.github.io/ai-nav/">
@@ -30,96 +30,132 @@
   --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;max-width:100%}
 body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65}
+img,svg,video{max-width:100%}
 header.hero{background:var(--bg);color:var(--ink);padding:46px 16px 30px;text-align:center;border-bottom:1px solid var(--line)}
 header.hero h1{font-family:var(--serif);font-size:32px;letter-spacing:8px;font-weight:600}
-header.hero p{color:var(--muted);font-size:14px;margin-top:10px;max-width:660px;margin-left:auto;margin-right:auto}
+@media(max-width:480px){header.hero{padding:34px 12px 24px}header.hero h1{font-size:26px;letter-spacing:4px}}
+header.hero p{color:var(--muted);font-size:14px;margin-top:10px;max-width:660px;margin-left:auto;margin-right:auto;overflow-wrap:anywhere}
 .updated{font-size:12px;color:var(--muted);margin-top:12px}
-.searchbar{max-width:640px;margin:22px auto 0;display:flex;gap:8px;padding:0 4px}
-.searchbar input{flex:1;padding:13px 16px;border:1px solid var(--line);border-radius:12px;font-size:15px;outline:none;background:#fff;font-family:inherit;color:var(--ink)}
+.searchbar{max-width:640px;margin:22px auto 0;display:flex;gap:8px;padding:0 4px;width:100%}
+.searchbar input{flex:1 1 auto;min-width:0;padding:13px 16px;border:1px solid var(--line);border-radius:12px;font-size:15px;outline:none;background:#fff;font-family:inherit;color:var(--ink)}
 .searchbar input:focus{border-color:var(--acc)}
-.searchbar button{padding:0 22px;border:none;border-radius:12px;background:var(--acc);color:#fff;font-size:15px;cursor:pointer;font-family:inherit}
+.searchbar button{flex:0 0 auto;padding:0 22px;border:none;border-radius:12px;background:var(--acc);color:#fff;font-size:15px;cursor:pointer;font-family:inherit}
 .searchbar button:hover{background:var(--acc-deep)}
-nav.cats{position:sticky;top:0;z-index:50;background:rgba(245,243,236,.97);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:12px}
-nav.cats button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:13.5px;cursor:pointer;color:var(--ink);font-family:inherit}
+.modelchips{max-width:720px;margin:14px auto 0;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;padding:0 4px}
+.modelchips.inpage{max-width:none;margin:0 0 12px;justify-content:flex-start;padding:0}
+.mc-label{font-size:12.5px;color:var(--muted)}
+.mchip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;font-size:12.5px;cursor:pointer;color:var(--ink);font-family:inherit;max-width:100%}
+.mchip.active{background:var(--acc);color:#fff;border-color:var(--acc)}
+nav.cats{position:sticky;top:0;z-index:50;background:rgba(245,243,236,.97);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;padding:12px;max-width:100vw;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+nav.cats::-webkit-scrollbar{display:none}
+nav.cats button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:13.5px;cursor:pointer;color:var(--ink);font-family:inherit;white-space:nowrap}
 nav.cats button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
-main{max-width:1080px;margin:0 auto;padding:20px 14px 44px}
-section.cat{margin-bottom:34px}
-section.cat h2{font-family:var(--serif);font-size:21px;margin:8px 4px 14px;display:flex;align-items:center;gap:10px;font-weight:600}
-section.cat h2 .count{font-family:var(--sans);font-size:12.5px;color:var(--muted);font-weight:normal}
-.grid{display:grid;grid-template-columns:1fr;gap:14px}
-@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
-@media(min-width:960px){.grid{grid-template-columns:1fr 1fr 1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+main{max-width:1080px;margin:0 auto;padding:20px 14px 44px;width:100%}
+section.cat{margin-bottom:34px;min-width:0}
+section.cat h2{font-family:var(--serif);font-size:21px;margin:8px 4px 14px;display:flex;align-items:center;gap:10px;font-weight:600;flex-wrap:wrap;overflow-wrap:anywhere}
+section.cat h2 .count{font-family:var(--sans);font-size:12.5px;color:var(--muted);font-weight:normal;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0;overflow:hidden}
 .card .top{display:flex;align-items:center;gap:8px}
 .rank{font-size:12px;color:var(--muted);flex:0 0 auto}
-.card h3{font-size:16px;flex:1}
+.card h3{font-size:16px;flex:1;min-width:0;overflow-wrap:anywhere}
 .score{flex:0 0 auto;font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 11px;white-space:nowrap}
 .score.s-high{background:#E3EFE5;color:#2E6B44}
 .score.s-mid{background:#F5EBD2;color:#8A6A24}
 .score.s-low{background:#F4DCD4;color:#9C4A3A}
-.host{font-size:12px;color:var(--muted)}
-.desc{font-size:14px;color:#3A362F}
+.host{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.desc{font-size:14px;color:#3A362F;overflow-wrap:anywhere}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-size:12px;background:#F4F1E7;color:#5C564A;border-radius:999px;padding:3px 10px}
-.meta{font-size:12.5px;color:#5C564A}
+.chip{font-size:12px;background:#F4F1E7;color:#5C564A;border-radius:999px;padding:3px 10px;max-width:100%;overflow-wrap:anywhere}
+.meta{font-size:12.5px;color:#5C564A;overflow-wrap:anywhere}
 .meta b{color:var(--acc-deep);font-weight:700}
 .offers{display:flex;flex-wrap:wrap;gap:6px}
-.offer{font-size:12.5px;background:#FBF6EC;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:#5C564A}
+.offer{font-size:12.5px;background:#FBF6EC;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:#5C564A;max-width:100%;overflow-wrap:anywhere}
 .offer b{color:var(--acc-deep)}
-.risk{font-size:12.5px;color:#8A5A1E;background:#FAF0DA;border-radius:10px;padding:8px 11px}
-.verified{font-size:12px;color:var(--muted)}
+.risk{font-size:12.5px;color:#8A5A1E;background:#FAF0DA;border-radius:10px;padding:8px 11px;overflow-wrap:anywhere}
+.verified{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
 .actions{display:flex;gap:10px;margin-top:auto;padding-top:6px}
-.actions a,.actions button{flex:1;text-align:center;font-size:14px;border-radius:12px;padding:11px 0;cursor:pointer;text-decoration:none;border:1px solid var(--line);font-family:inherit}
+.actions a,.actions button{flex:1 1 0;min-width:0;text-align:center;font-size:14px;border-radius:12px;padding:11px 0;cursor:pointer;text-decoration:none;border:1px solid var(--line);font-family:inherit}
 .btn-visit{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn-tweet{background:#fff;color:var(--ink)}
 .empty{text-align:center;color:var(--muted);padding:30px;font-size:14px}
-section.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin-bottom:26px}
+.panel-wrap{max-width:1080px;margin:0 auto;padding:0 14px;width:100%}
+section.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin-bottom:26px;min-width:0;overflow:hidden}
 section.panel h2{font-family:var(--serif);font-size:20px;margin-bottom:12px;font-weight:600}
 form.submit label{display:block;font-size:13.5px;margin:12px 0 5px;color:#3A362F}
-form.submit input,form.submit select,form.submit textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:12px;font-size:14px;font-family:inherit;background:#fff;color:var(--ink)}
+form.submit input,form.submit select,form.submit textarea{width:100%;max-width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:12px;font-size:14px;font-family:inherit;background:#fff;color:var(--ink)}
 form.submit textarea{resize:vertical;min-height:70px}
-.form-btns{display:flex;gap:10px;margin-top:16px}
-.form-btns button{flex:1;padding:12px;border-radius:12px;font-size:14px;cursor:pointer;border:1px solid var(--line);font-family:inherit}
+.form-btns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.form-btns button{flex:1 1 140px;min-width:0;padding:12px;border-radius:12px;font-size:14px;cursor:pointer;border:1px solid var(--line);font-family:inherit}
 .btn-github{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn-mail{background:#fff;color:var(--ink)}
-.contact p{font-size:14px;margin:6px 0}
+.contact p{font-size:14px;margin:6px 0;overflow-wrap:anywhere}
 .contact a{color:var(--acc-deep);text-decoration:none}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 16px;border-top:1px solid var(--line)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 16px;border-top:1px solid var(--line);overflow-wrap:anywhere}
 footer .warn{max-width:720px;margin:0 auto 12px;color:#8A5A1E}
-.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;padding:11px 20px;border-radius:12px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:99}
+.contact-block{max-width:720px;margin:20px auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 16px}
+.contact-block .cb-title{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.contact-block p{font-size:14px;margin:6px 0;color:#3A362F}
+.contact-block a{color:var(--acc-deep);text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;padding:11px 20px;border-radius:12px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:99;max-width:calc(100vw - 32px);text-align:center}
 .toast.show{opacity:1}
-.feat-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:0 0 24px}
-@media(min-width:640px){.feat-grid{grid-template-columns:1fr 1fr}}
-.feat-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
-.feat-card .f-top{display:flex;align-items:center;gap:10px}
+.feat-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0 0 24px}
+@media(min-width:640px){.feat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.feat-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0;overflow:hidden}
+.feat-card .f-top{display:flex;align-items:center;gap:10px;min-width:0}
 .feat-card .f-icon{font-size:24px;background:var(--acc-soft);border-radius:12px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
-.feat-card h3{font-family:var(--serif);font-size:18px;flex:1;font-weight:600}
-.feat-card .f-score{font-size:12.5px;font-weight:700;background:#E3EFE5;color:#2E6B44;border-radius:999px;padding:4px 11px;white-space:nowrap}
-.feat-card .f-desc{font-size:13.5px;color:#3A362F}
-.feat-card .f-go{margin-top:auto;align-self:flex-start;color:var(--acc-deep);font-size:14px;font-weight:700;text-decoration:none}
-.chead{display:flex;align-items:center;gap:12px}
+.feat-card h3{font-family:var(--serif);font-size:18px;flex:1;min-width:0;font-weight:600;overflow-wrap:anywhere}
+.feat-card .f-score{font-size:12.5px;font-weight:700;background:#E3EFE5;color:#2E6B44;border-radius:999px;padding:4px 11px;white-space:nowrap;flex:0 0 auto}
+.feat-card .f-desc{font-size:13.5px;color:#3A362F;overflow-wrap:anywhere}
+.feat-card .f-go{margin-top:auto;align-self:flex-start;color:var(--acc-deep);font-size:14px;font-weight:700;text-decoration:none;overflow-wrap:anywhere;max-width:100%}
+.chead{display:flex;align-items:center;gap:12px;min-width:0}
 .chead .c-icon{font-size:24px;background:#F1ECE0;border-radius:12px;width:46px;height:46px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
 .chead .c-names{flex:1;min-width:0}
 .chead .c-name{font-family:var(--serif);font-size:17px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chead .c-sub{font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sortbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.sortbar button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:13px;cursor:pointer;color:var(--ink);font-family:inherit}
+.sortbar button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.olist{display:flex;flex-direction:column;gap:10px;min-width:0}
+.orow{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+.o-rank{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:#F1ECE0;color:#5C564A;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.o-main{flex:1;min-width:0}
+.o-name{font-size:14.5px;font-weight:600;overflow-wrap:anywhere}
+.o-model{font-size:11.5px;font-weight:400;background:var(--acc-soft);color:var(--acc-deep);border-radius:999px;padding:2px 9px;margin-left:8px;white-space:nowrap}
+.o-site{font-size:12.5px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere;line-height:1.9}
+.o-site a{color:var(--ink);font-weight:700;text-decoration:none}
+.o-site .score{font-size:11.5px;padding:2px 9px}
+.o-price{flex:0 0 auto;text-align:right}
+.o-price b{display:block;font-size:17px;color:var(--acc-deep);white-space:nowrap}
+.o-price span{display:block;font-size:12px;color:var(--muted);white-space:nowrap}
+@media(max-width:480px){.orow{gap:9px;padding:12px}.o-price b{font-size:15px}.o-model{display:inline-block;margin:4px 0 0}}
+.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:22px 0 6px}
+.pager button{border:1px solid var(--line);background:#fff;border-radius:10px;min-width:38px;padding:9px 12px;font-size:13.5px;cursor:pointer;color:var(--ink);font-family:inherit}
+.pager button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pager button:disabled{opacity:.4;cursor:default}
+.pager .p-info{font-size:12.5px;color:var(--muted);width:100%;text-align:center;margin-top:6px}
 </style>
 </head>
 <body>
 <header class="hero">
   <h1>AI会员导航</h1>
-  <p>会员代充 · API中转 · 国际聚合 —— 只收录贩卖 AI 大模型会员与 API 的网站，价格公开标注，按可靠度验证排序，每日复查</p>
+  <p>会员代充 · API中转 · 国际聚合 —— 只收录贩卖 AI 大模型会员与 API 的网站，价格公开标注，可靠度排行、价格排行、按模型比价，每日复查</p>
   <div class="searchbar">
     <input id="q" type="search" placeholder="搜索网站名称 / 模型 / 域名…" aria-label="搜索">
     <button onclick="doSearch()">搜索</button>
   </div>
+  <div class="modelchips" id="modelchips"></div>
   <div class="updated" id="updated"></div>
 </header>
 <nav class="cats" id="catnav" aria-label="分类"></nav>
 <main id="main"></main>
 
-<section class="panel" style="max-width:1080px;margin:0 auto 24px" id="submit-panel">
-  <div style="padding:0 12px">
+<div class="panel-wrap">
+<section class="panel" id="submit-panel">
   <h2>提交收录</h2>
   <p style="font-size:13.5px;color:var(--muted)">发现新的 AI 会员 / API 售卖网站？填写后可通过 GitHub Issue 或邮件自动提交，管理员会在下一次每日验证时按入选标准审核收录。</p>
   <form class="submit" id="submitForm" onsubmit="return submitSite(event)">
@@ -138,22 +174,19 @@ footer .warn{max-width:720px;margin:0 auto 12px;color:#8A5A1E}
       <button type="button" class="btn-mail" onclick="submitByMail()">通过邮件提交</button>
     </div>
   </form>
-  </div>
 </section>
-
-<section class="panel" style="max-width:1080px;margin:0 auto 24px" id="contact-panel">
-  <div style="padding:0 12px" class="contact">
-  <h2>商务合作</h2>
-  <p>收录申请、广告合作、数据纠错，欢迎联系：</p>
-  <p>📧 邮箱：<a href="mailto:hhvip8@gmail.com">hhvip8@gmail.com</a></p>
-  <p>𝕏 &nbsp;X：<a href="https://x.com/zhegemin" target="_blank" rel="noopener">@zhegemin</a></p>
-  </div>
-</section>
+</div>
 
 <footer>
   <p class="warn">⚠️ 风险提示：本站仅收录公开网站信息并做可访问性与公开信号核验，排序不构成购买推荐。会员代充与 API 中转存在跑路、封号、降智、掺水、余额清零等风险，充值前请自行核实、小额试用，风险自负。</p>
   <p>AI会员导航 · 数据每日自动验证更新 · <a href="catalog.html" style="color:var(--muted)">全部收录（文字版）</a> · <a href="llms.txt" style="color:var(--muted)">llms.txt</a> · <a href="sitemap.xml" style="color:var(--muted)">sitemap</a></p>
-  <p>联系邮箱：<a href="mailto:hhvip8@gmail.com" style="color:var(--muted)">hhvip8@gmail.com</a> · <span id="busuanzi_container_site_pv">本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</span><span id="busuanzi_container_site_uv"> · 访客 <span id="busuanzi_value_site_uv"></span> 人</span></p>
+  <p><span id="busuanzi_container_site_pv">本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</span><span id="busuanzi_container_site_uv"> · 访客 <span id="busuanzi_value_site_uv"></span> 人</span></p>
+  <div class="contact-block">
+    <div class="cb-title">商务合作 · 联系方式</div>
+    <p>收录申请、广告合作、数据纠错，欢迎联系</p>
+    <p>📧 商务邮箱：<a href="mailto:hhvip8@gmail.com">hhvip8@gmail.com</a></p>
+    <p>𝕏 X：<a href="https://x.com/zhegemin" target="_blank" rel="noopener">@zhegemin</a></p>
+  </div>
 </footer>
 <div class="toast" id="toast"></div>
 <script src="data.js"></script>
