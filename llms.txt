@@ -3,7 +3,7 @@
 > 收录全网贩卖 AI 大模型会员与 API 的网站：会员代充价格、国内 API 中转站倍率、国际 API 聚合平台，按可靠度逐项验证打分排序，每日复查更新。
 
 网站：https://jxsite.github.io/ai-nav/
-收录总数：138 站（更新于 2026-12-19）
+收录总数：144 站（更新于 2026-12-20）
 完整数据：https://jxsite.github.io/ai-nav/llms-full.txt
 文字版目录：https://jxsite.github.io/ai-nav/catalog.html
 
@@ -22,6 +22,6 @@
 
 ## 分类
 
-- 会员代充：97 站
-- API中转：23 站
-- 国际聚合：18 站
+- 会员代充：98 站
+- API中转：26 站
+- 国际聚合：20 站
