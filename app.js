@@ -171,6 +171,7 @@ html += `<button class="${view === c ? "active" : ""}" onclick="setView('${c}')"
 });
 html += `<button class="${view === "price" ? "active" : ""}" onclick="setView('price')">💰 价格排行</button>`;
 html += `<button class="${view === "model" ? "active" : ""}" onclick="setView('model')">🧩 按模型比价</button>`;
+html += `<button onclick="document.getElementById('submit-panel').scrollIntoView({behavior:'smooth'})">📮 提交收录</button>`;
 nav.innerHTML = html;
 }
 function renderModelChips(){
