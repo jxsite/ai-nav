@@ -1,0 +1,27 @@
+# AI会员导航
+
+> 收录全网贩卖 AI 大模型会员与 API 的网站：会员代充价格、国内 API 中转站倍率、国际 API 聚合平台，按可靠度逐项验证打分排序，每日复查更新。
+
+网站：https://jxsite.github.io/ai-nav/
+收录总数：138 站（更新于 2026-12-19）
+完整数据：https://jxsite.github.io/ai-nav/llms-full.txt
+文字版目录：https://jxsite.github.io/ai-nav/catalog.html
+
+## 精选推荐（可靠度前 10）
+
+- [OpenRouter](https://openrouter.ai)（可靠度 90/100）：一个 API key 调用 700+ 模型、100+ 提供商（Claude/GPT/Gemini/DeepSeek 等文本、图像、视频、音频），自动路由与故障转移，按量付费无订阅。
+- [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/reference/pricing/)（可靠度 85/100）：Cloudflare 官方网关产品：分析/缓存/限流加 Unified Billing，一个入口调用 OpenAI/Anthropic/Google/xAI/Groq/Workers AI 等。
+- [Vercel AI Gateway](https://vercel.com/academy/ai-gateway/why-ai-gateway)（可靠度 85/100）：Vercel 官方网关：一个 key 一个接口调用多家模型（OpenAI/Anthropic/Google/xAI/DeepSeek 等数百模型），带路由、故障转移与逐请求成本记录。
+- [GamsGo](https://www.gamsgo.com/)（可靠度 75/100）：英国伦敦的全球数字订阅合租平台，AI工具、流媒体、游戏代充一站式，自称运营7年、1000万用户。
+- [账号星球（AccountBoy）](https://accountboy.com/)（可靠度 75/100）：海外数字账号一站式商城，含ChatGPT/Claude/Midjourney等AI工具账号、代充与合租，自称2019年成立。
+- [12GPT](https://12gpt.com)（可靠度 70/100）：ChatGPT Plus/Pro 代充到自己账号，Plus ¥135/月，微信/支付宝支付
+- [GETGPT Pro](https://getgpt.pro)（可靠度 65/100）：ChatGPT Plus/Pro、Claude、Cursor、Gemini 代充平台，卡密自助充值，支付宝/微信支付，自称服务 2.4 万+用户。
+- [PlusGO](https://plusgo.pro)（可靠度 65/100）：ChatGPT Go/Plus/Pro 代充，自称 2025 年起运营、服务 1.5 万+用户，承诺 30 天不掉订阅，支付宝/微信支付。
+- [瑶瑶 yaoyao.chat](https://yaoyao.chat/)（可靠度 65/100）：中文 AI 会员代充商城（300万粉丝博主运营）：ChatGPT Plus ¥129/月、Claude Pro ¥159/月，充到自己账号。
+- [维塔斯AI / 多模API dmapi](https://www.dmapi.ai/)（可靠度 60/100）：企业级多模API，200+模型含GPT/Claude/Gemini/DeepSeek/GLM/Kimi/Qwen/Grok，官方Key独立池
+
+## 分类
+
+- 会员代充：97 站
+- API中转：23 站
+- 国际聚合：18 站
