@@ -157,7 +157,7 @@ footer .warn{max-width:720px;margin:0 auto 12px;color:#8A5A1E}
 <div class="panel-wrap">
 <section class="panel" id="submit-panel">
   <h2>提交收录</h2>
-  <p style="font-size:13.5px;color:var(--muted)">发现新的 AI 会员 / API 售卖网站？把链接提交上来，<b>人工审核</b>：我们会实际打开验证、按入选标准打分，审核通过后收录上线；诈骗、跑路、仿冒站一律不收。</p>
+  <p style="font-size:13.5px;color:var(--muted)">发现新的 AI 会员 / API 售卖网站？把链接提交上来，申请后约 2 天审核：我们会实际打开验证、按入选标准打分，合格收录上线，标准太差不收；诈骗、跑路、仿冒站一律不收。</p>
   <form class="submit" id="submitForm" onsubmit="return submitSite(event)">
     <label>网站名称 *</label><input id="f-name" required maxlength="60" placeholder="例如：示例API中转">
     <label>网站地址 *</label><input id="f-url" required maxlength="200" placeholder="https://example.com" inputmode="url">
@@ -175,6 +175,28 @@ footer .warn{max-width:720px;margin:0 auto 12px;color:#8A5A1E}
     </div>
   </form>
 </section>
+
+<section class="panel"  id="ad-panel">
+  <div style="padding:0 12px">
+  <h2>📌 置顶广告位 · 100 USDT / 月</h2>
+  <p style="font-size:13.5px;color:var(--muted)">已收录网站可购买首页置顶展示 30 天，价格 <b>100 USDT/月</b>。付款到 BSC（BEP20）USDT 地址：<br><code style="word-break:break-all">0x5b56e7821b2a5a765d4dc0280f6e6e80158b3509</code></p>
+  <p style="font-size:13.5px;color:var(--muted)">付款后填写下面信息提交，我们检测到到账并审核通过后即置顶。<b>严禁欺诈</b>：诈骗、跑路、仿冒、货不对版的网站一律不置顶、不收录，情节严重直接下架；付款前请确认网站合规，欺诈站付款不退款。</p>
+  <form class="submit" onsubmit="return buyPin(event)">
+    <label>网站名称 *</label><input id="p-name" required maxlength="60" placeholder="已收录的网站名称">
+    <label>网站地址 *</label><input id="p-url" required maxlength="200" placeholder="https://example.com" inputmode="url">
+    <label>付款交易哈希 TxHash *</label><input id="p-tx" required maxlength="100" placeholder="0x...">
+    <label>你的联系方式（选填）</label><input id="p-contact" maxlength="120" placeholder="邮箱 / 微信 / X">
+    <div class="form-btns"><button type="submit" class="btn-github">提交置顶申请</button></div>
+  </form>
+  </div>
+</section>
+<script>
+function buyPin(e){e.preventDefault();
+var n=document.getElementById('p-name').value.trim(),u=document.getElementById('p-url').value.trim(),t=document.getElementById('p-tx').value.trim(),c=document.getElementById('p-contact').value.trim();
+var body='网站名称：'+n+'\n网站地址：'+u+'\n付款金额：100 USDT（BSC/BEP20）\n收款地址：0x5b56e7821b2a5a765d4dc0280f6e6e80158b3509\n交易哈希：'+t+'\n联系方式：'+(c||'（无）')+'\n\n我确认本站无欺诈、跑路、仿冒行为，同意审核不通过不置顶。';
+window.open('https://github.com/jxsite/ai-nav/issues/new?title='+encodeURIComponent('[购买置顶] '+n)+'&body='+encodeURIComponent(body),'_blank');
+return false;}
+</script>
 </div>
 
 <footer>

@@ -148,6 +148,20 @@ if (page < 1) page = 1;
 return list.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 }
 
+
+function pinnedHTML(){
+const today = new Date().toISOString().slice(0,10);
+const top = SITES.filter(s => s.pinned_until && s.pinned_until >= today && s.status !== "down");
+if (!top.length) return "";
+return `<section class="cat"><h2>📌 置顶推荐 <span class="count">广告</span></h2>
+<div class="feat-grid">` + top.map(s => `<article class="feat-card">
+<div class="f-top"><div class="f-icon">${CATS[s.cat] ? CATS[s.cat].icon : "🔌"}</div>
+<h3>${esc(s.name)}</h3><span class="f-score">可靠度 ${s.score}</span></div>
+<div class="f-desc">${esc(s.desc)}</div>
+<a class="f-go" href="${esc(s.url)}" target="_blank" rel="noopener nofollow">访问 ${esc(hostOf(s.url))} →</a>
+</article>`).join("") + `</div></section>`;
+}
+
 function renderFeatured(){
 const top = sortedSites(SITES.filter(s => s.status !== "down")).slice(0, 4);
 if (!top.length) return "";
@@ -236,7 +250,7 @@ renderModelChips();
 document.getElementById("updated").textContent = `共收录 ${SITES.length} 站 · 数据更新于 ${UPDATED_AT} · 每日自动验证`;
 const main = document.getElementById("main");
 let html = "";
-if (view === "all" && !query && page === 1) html += renderFeatured();
+if (view === "all" && !query && page === 1) html += pinnedHTML() + renderFeatured();
 if (view === "price") html += renderPriceList();
 else if (view === "model") html += renderModelList();
 else html += renderSiteList();
