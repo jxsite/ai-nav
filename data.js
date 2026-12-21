@@ -2199,7 +2199,7 @@ const SITES = [
   "offers": [
    {
     "name": "ChatGPT Plus 成品号",
-    "price": 30.0,
+    "price": 30,
     "currency": "USD"
    },
    {
@@ -2246,7 +2246,7 @@ const SITES = [
   "offers": [
    {
     "name": "ChatGPT Plus 30 Day Warranty",
-    "price": 16.0,
+    "price": 16,
     "currency": "USD"
    }
   ],
@@ -3241,6 +3241,19 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "新收录，运营主体/年限/支付方式/退款政策未核全，无独立口碑样本；价值档极低价有上游/降智风险，建议先小额并用质量档。无诈骗实锤。",
+  "verified": "2026-12-21",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "水果AI中转站 Fruit AI",
+  "url": "https://www.cscxigua.com/",
+  "cat": "relay",
+  "desc": "AI 大模型 API 中转，一个密钥接入 Claude/GPT/Gemini/DeepSeek，兼容 OpenAI 与 Anthropic 协议，按量计费",
+  "score": 30,
+  "pricing": "按每百万 token 计费，站内公开各模型单价可与参考价对比；新注册不赠额",
+  "pay": "支付宝在线充值（$1/$5/$10/$20/$50 档，余额不过期）",
+  "risks": "新站无第三方口碑、主体信息未公示，先小额试充；运营方自荐收录",
   "verified": "2026-12-21",
   "status": "ok",
   "down_days": 0
