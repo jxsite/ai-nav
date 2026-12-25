@@ -202,7 +202,7 @@ return false;}
 <footer>
   <p class="warn">⚠️ 风险提示：本站仅收录公开网站信息并做可访问性与公开信号核验，排序不构成购买推荐。会员代充与 API 中转存在跑路、封号、降智、掺水、余额清零等风险，充值前请自行核实、小额试用，风险自负。</p>
   <p>AI会员导航 · 数据每日自动验证更新 · <a href="catalog.html" style="color:var(--muted)">全部收录（文字版）</a> · <a href="llms.txt" style="color:var(--muted)">llms.txt</a> · <a href="sitemap.xml" style="color:var(--muted)">sitemap</a></p>
-  <p><span id="busuanzi_container_site_pv">本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</span><span id="busuanzi_container_site_uv"> · 访客 <span id="busuanzi_value_site_uv"></span> 人</span></p>
+  <p><span id="site-stats">本站总访问量 <b id="site-pv">…</b> 次 · 访客 <b id="site-uv">…</b> 人次</span></p>
   <div class="contact-block">
     <div class="cb-title">商务合作 · 联系方式</div>
     <p>收录申请、广告合作、数据纠错，欢迎联系</p>
@@ -213,7 +213,7 @@ return false;}
 <div class="toast" id="toast"></div>
 <script src="data.js"></script>
 <script src="app.js"></script>
-<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script>new Image().src='https://tapecard.net/nav-stats/c?s=ai&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer)</script>
+<script>new Image().src='https://tapecard.net/nav-stats/c?s=ai&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer);
+setTimeout(function(){fetch('https://tapecard.net/nav-stats/total?s=ai').then(function(r){return r.json()}).then(function(d){document.getElementById('site-pv').textContent=d.pv;document.getElementById('site-uv').textContent=d.uv;}).catch(function(){var e=document.getElementById('site-stats');if(e)e.textContent='';});},600);</script>
 </body>
 </html>
