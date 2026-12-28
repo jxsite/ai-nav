@@ -1,4 +1,4 @@
-const UPDATED_AT = "2026-12-28";
+const UPDATED_AT = "2026-12-29";
 const SITES = [
  {
   "name": "账号星球（AccountBoy）",
@@ -28,7 +28,7 @@ const SITES = [
    "合租/成品账号模式可能违反各平台ToS",
    "未见ICP备案公示"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -54,7 +54,7 @@ const SITES = [
    "账号合租模式可能违反各平台服务条款",
    "平台兼营集市模式，卖家质量需自行甄别"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -77,7 +77,7 @@ const SITES = [
    "无ICP备案公示",
    "Claude Pro iOS 充值卡已下架（2026-12-01 实测），现售美虚拟卡·自行支付 ¥249.90"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -104,7 +104,7 @@ const SITES = [
    "人工代充需账号配合",
    "无ICP备案公示"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -132,7 +132,7 @@ const SITES = [
    "无ICP备案公示",
    "支付方式未在公开页确认"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -153,7 +153,7 @@ const SITES = [
    "用户数、成功率等为站方自述，未独立验证",
    "代充需提交账号 Session，有账号安全风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -181,7 +181,7 @@ const SITES = [
    "Claude Pro 自助充值已暂停（2026-12-01 实测：频繁触发身份核验与付款后未到账）",
    "Claude Pro 自助充值已暂停（2026-12-02 实测：频繁触发身份核验与付款后未到账）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -202,7 +202,7 @@ const SITES = [
    "用户数为站方自述",
    "代充需提交一次性登录凭证"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -230,7 +230,7 @@ const SITES = [
    "封号不在质保范围",
    "经第三方小店下单（购买链接跳转至第三方小店）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -252,7 +252,7 @@ const SITES = [
    "代充需提交 Session 凭证",
    "套餐页购买按钮需登录后可用"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -279,7 +279,7 @@ const SITES = [
    "GitHub 指南引用方为利益相关（仓库维护者自营）",
    "代充需提交 Session"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -301,7 +301,7 @@ const SITES = [
    "销量为站方自述",
    "退款政策未明确公示"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -321,7 +321,7 @@ const SITES = [
   "risks": [
    "运营时长与用户规模为自称未独立验证"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -342,7 +342,7 @@ const SITES = [
    "2026年新站，运营年限短",
    "第三方独立评价少"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -364,7 +364,7 @@ const SITES = [
    "Claude 代充本身有风控封号风险，站方声明风险自担",
    "运营时长不明"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -390,7 +390,7 @@ const SITES = [
    "运营时长无公开证据",
    "第三方代充非官方，账号风控风险需自担"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -413,7 +413,7 @@ const SITES = [
    "独立第三方网站，非官方授权（官网自述）",
    "低价账号存在被 OpenAI 封禁风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -445,7 +445,7 @@ const SITES = [
    "无第三方口碑",
    "运营时长未知"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -473,7 +473,7 @@ const SITES = [
    "多款套餐售罄",
    "成品号模式，账号非本人注册"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -505,7 +505,7 @@ const SITES = [
    "\"No Ban Issue\" 宣传存疑",
    "共享账号模式"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -531,7 +531,7 @@ const SITES = [
    "代充模式（OpenAI/Anthropic 不支持大陆直接付款）",
    "个人 IP 运营，非公司主体"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -561,11 +561,11 @@ const SITES = [
   "risks": [
    "域名较新，运营时长未知",
    "第三方口碑样本未见，介于拼团合租模式",
-   "连续26天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）"
+   "连续27天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "down",
-  "down_days": 26
+  "down_days": 27
  },
  {
   "name": "Follownic",
@@ -586,7 +586,7 @@ const SITES = [
    "共享账号模式：违反 OpenAI 账号个人使用条款，封号风险由平台换号兜底但不改变条款风险",
    "仅支持 ChatGPT Plus 共享账号"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -609,7 +609,7 @@ const SITES = [
    "无 ICP 备案",
    "其推广文章所称 158 元/月与首页 20 美元/月标价不一致"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -641,7 +641,7 @@ const SITES = [
    "部分为共享/租赁号；Anthropic 不允许账号转售，存在封号风险",
    "价格为多卖家挂单价，随卖家变动"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -663,7 +663,7 @@ const SITES = [
    "Claude 具体套餐价需选规格后才显示，页面仅给 $10–$147 区间",
    "共享号存在封号风险；仅保订阅问题，不保违规封号"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -685,7 +685,7 @@ const SITES = [
    "页面价为促销价（原价 $71.84，售价 $36.49）",
    "注意与此前因诈骗举报被排除的 SCDKey 是两家不同网站"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -717,7 +717,7 @@ const SITES = [
    "首页宣传“€5.99 起”与实际 Pro 价 €11.99 不一致",
    "新站背景不明，评价为站内自有展示"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -739,7 +739,7 @@ const SITES = [
    "共享账号可互相看到聊天记录，勿用于敏感数据",
    "账号交易/共享违反 OpenAI 条款，有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -771,7 +771,7 @@ const SITES = [
    "共享账号有隐私与封号风险",
    "账号代充违反平台条款"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -792,7 +792,7 @@ const SITES = [
    "新站，无运营年限与第三方口碑证据",
    "代充类服务本身存在平台规则风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -818,7 +818,7 @@ const SITES = [
    "第三方代充，账号合规风险与其它代充站相同（违反平台条款有封号风险）",
    "“99.7% 安全率”为站方自称，无第三方佐证"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -844,7 +844,7 @@ const SITES = [
    "需向站点粘贴 ChatGPT 会话 JSON（含 accessToken），存在会话资料外泄风险",
    "第三方代充，平台条款封号风险不在质保内"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -870,7 +870,7 @@ const SITES = [
    "新站，第三方口碑样本极小",
    "第三方代充违反 OpenAI 条款有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -891,7 +891,7 @@ const SITES = [
    "新站，2026-10-28 才见 V2EX 推广，第三方口碑不足",
    "第三方代充违反 OpenAI 条款有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -917,7 +917,7 @@ const SITES = [
    "第三方代充，账号风控风险自担",
    "无 ICP 备案公示"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -944,7 +944,7 @@ const SITES = [
    "运营时长未核验",
    "无 ICP 备案"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -975,7 +975,7 @@ const SITES = [
    "共享席位，违反 OpenAI/Anthropic 账号条款，有封号风险",
    "印度本地支付为主，国内用户支付不便"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -995,7 +995,7 @@ const SITES = [
   "risks": [
    "聚合服务非官方账号，模型以平台实际提供为准"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1021,11 +1021,11 @@ const SITES = [
    "仅收加密货币，无银行卡支付",
    "账号被封不退款不换号",
    "运营时间与第三方口碑未知",
-   "连续33天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+   "连续34天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "down",
-  "down_days": 33
+  "down_days": 34
  },
  {
   "name": "SubsCheap",
@@ -1045,7 +1045,7 @@ const SITES = [
    "封号不换不退",
    "仅 WhatsApp 下单，无公开结账"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1066,7 +1066,7 @@ const SITES = [
    "运营时间与第三方口碑未知",
    "需 WhatsApp 注册+钱包充值"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1082,7 +1082,7 @@ const SITES = [
    "新站，第三方口碑待验证",
    "成品号需固定 IP 养号 3-7 天再改密"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1103,7 +1103,7 @@ const SITES = [
    "2025年7月曾因监管要求全面停运，9月改名 WildAI 后仅恢复 GPT 单场景订阅，虚拟卡业务已下架",
    "第三方代充，违反平台条款有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1130,7 +1130,7 @@ const SITES = [
    "第三方代充，违反 OpenAI 条款有封号风险",
    "下单需提交账号邮箱与激活码"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1151,7 +1151,7 @@ const SITES = [
    "2026 年 10 月底才见于收录的新站，无长期运营记录与第三方口碑",
    "第三方代充，违反 OpenAI 条款有封号风险；反代/共享/提取 API Key 等行为不在质保内"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1177,7 +1177,7 @@ const SITES = [
    "价格为 2026-10-30 快照口径，Claude Pro 当时已售罄；运营不足1年（FAQ 始于 2026-06），第三方口碑未核实",
    "账号代充类服务存在平台风控风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1200,7 +1200,7 @@ const SITES = [
    "日销 30 万等宣传数字未经核实",
    "明确暂不支持中国大陆地区用户购买"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1228,7 +1228,7 @@ const SITES = [
    "运营时长与第三方口碑未核实",
    "共享账号违反平台条款，有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1250,7 +1250,7 @@ const SITES = [
    "共享账号违反平台条款，有封号风险",
    "仅菲律宾本地支付（GCash/Maya/银行 App）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1272,7 +1272,7 @@ const SITES = [
    "巴基斯坦本地店，运营年限未核实",
    "商品价格为 PKR，比价需换算"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1304,7 +1304,7 @@ const SITES = [
    "口碑为站内自有评价（370 条），未独立核实",
    "运营时长未核实"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1332,7 +1332,7 @@ const SITES = [
    "面向巴基斯坦本地用户，国内用户支付与沟通不便",
    "买卖账号违反平台条款，有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1354,7 +1354,7 @@ const SITES = [
    "运营年限不明",
    "无第三方口碑"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1382,7 +1382,7 @@ const SITES = [
    "无第三方口碑",
    "代充服务违反OpenAI条款、有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1404,7 +1404,7 @@ const SITES = [
    "共享账号违反原平台条款",
    "主要面向拉美市场"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1433,7 +1433,7 @@ const SITES = [
    "越南试用号等低价款无质保",
    "仅加密货币/银行卡支付"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1462,7 +1462,7 @@ const SITES = [
    "支付方式未在首页确认",
    "代充需账号配合"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1495,7 +1495,7 @@ const SITES = [
    "无 ICP 备案公示",
    "代充需提交 Session"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1522,7 +1522,7 @@ const SITES = [
    "未见主流支付方式公示",
    "运营年限未见公示"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1545,7 +1545,7 @@ const SITES = [
    "未见主流支付方式与运营年限公示",
    "gpt-plus 2026-12-14 复核：Plus 成品号 ¥39.90 已售罄"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1567,7 +1567,7 @@ const SITES = [
    "“10年老店”为商家自述，未见第三方佐证",
    "订单以 USDT 结算"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1588,7 +1588,7 @@ const SITES = [
    "第三方代充，账号封禁不在售后范围",
    "开站不足 1 年（2026 年 9 月），无第三方口碑"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1609,7 +1609,7 @@ const SITES = [
    "第三方服务商，明确声明与 OpenAI/Anthropic 无隶属或授权",
    "账号封禁不在质保范围"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1631,7 +1631,7 @@ const SITES = [
    "无第三方口碑",
    "代充档（¥159/¥189）当前均售罄"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1658,7 +1658,7 @@ const SITES = [
    "第三方口碑未见",
    "退款政策首页未明示"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1681,7 +1681,7 @@ const SITES = [
    "退款政策未明示",
    "主营 SEO/CPA 工具，账号销售为副业"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1690,7 +1690,7 @@ const SITES = [
   "url": "https://aiwithbitcoin.com/",
   "cat": "membership",
   "desc": "用比特币等 28 种加密货币为自有账号开通 ChatGPT/Claude/Gemini 等 62 项 AI 订阅，官方计划、非共享号。",
-  "score": 5,
+  "score": 0,
   "offers": [
    {
     "name": "ChatGPT Plus（充到自有账号）",
@@ -1707,11 +1707,11 @@ const SITES = [
    "仅收加密货币，无主流卡支付",
    "首页起价按 3 个月计，单月价需进商品页确认",
    "运营时间未公开",
-   "连续3天无法访问（2026-12-28 VPS 复核 DNS 失败）"
+   "连续4天无法访问（2026-12-29 VPS 复核 DNS 失败）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "down",
-  "down_days": 3
+  "down_days": 4
  },
  {
   "name": "PayAIwithCrypto",
@@ -1736,7 +1736,7 @@ const SITES = [
    "与 AIwithBitcoin 高度同源（同一订单示例、同一版式），疑似同一运营方",
    "首页起价按 3 个月计"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1763,7 +1763,7 @@ const SITES = [
    "代充/成品号违反 OpenAI 与 Anthropic 平台条款，有封号风险",
    "在线支付加收 4% 手续费"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1800,7 +1800,7 @@ const SITES = [
    "运营时间不明，第三方口碑暂无",
    "代订阅违反平台条款，有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1834,7 +1834,7 @@ const SITES = [
    "代充违反平台条款，有封号风险",
    "建议合并前再人工复核，证据不足可剔除"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1856,7 +1856,7 @@ const SITES = [
    "买卖账号违反平台条款，有封号风险",
    "运营年限与第三方口碑未见"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1888,7 +1888,7 @@ const SITES = [
    "无 ICP 备案公示",
    "代充需提交账号资料"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1921,7 +1921,7 @@ const SITES = [
    "运营年份与 ICP 备案不明",
    "落地页价格为 indicative 起价，实际以下单页为准"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1953,7 +1953,7 @@ const SITES = [
    "账号买卖违反平台条款有封号风险",
    "Claude 成品号 0 销量"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -1981,7 +1981,7 @@ const SITES = [
    "账号类商品违反平台条款有封号风险",
    "商品深链本轮因限流未取到，buy_url暂用比价页"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2013,7 +2013,7 @@ const SITES = [
    "支付方式与客服渠道未在首页核实",
    "账号类商品违反平台条款有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2041,7 +2041,7 @@ const SITES = [
    "官方暂停礼品订阅通道期间 Claude 交付方式可能受限",
    "账号类商品违反平台条款有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2065,7 +2065,7 @@ const SITES = [
    "AI 公司封号不退款",
    "第三方口碑未核实"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2087,7 +2087,7 @@ const SITES = [
    "账号/代充类商品存在官方风控封号风险",
    "退款政策未明示（仅商品页保修）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2120,7 +2120,7 @@ const SITES = [
    "运营时长与 ICP 备案未核验",
    "代充违反 OpenAI 服务条款，存在封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2153,7 +2153,7 @@ const SITES = [
    "部分商品为成品号/共享席位，违反平台条款有封号风险",
    "价格为起价，实际按套餐浮动"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2170,7 +2170,7 @@ const SITES = [
    "代充违反 Anthropic 服务条款，存在封号风险",
    "Claude Pro 代充当前缺货（2026-12-27 卡密导航核对）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2196,7 +2196,7 @@ const SITES = [
    "仅支持比特币/闪电网络支付，无主流支付",
    "买卖AI账号违反平台条款，有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2217,7 +2217,7 @@ const SITES = [
    "仅支持加密货币支付",
    "低价成品号无质保，买卖账号违反平台条款有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2240,7 +2240,7 @@ const SITES = [
    "多分类0商品，部分卖家评分0.0",
    "账号转售违反平台条款，有封号/找回风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2262,11 +2262,11 @@ const SITES = [
    "退款/售后条款未在页面明示",
    "无独立第三方口碑核实",
    "2026-12-12 VPS 复核首页 HTTP 200",
-   "2026-12-20 VPS 复核 DNS 解析失败，连续9天无法访问"
+   "2026-12-20 VPS 复核 DNS 解析失败，连续10天无法访问"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "down",
-  "down_days": 9
+  "down_days": 10
  },
  {
   "name": "Admall",
@@ -2291,7 +2291,7 @@ const SITES = [
    "运营年限与第三方口碑无佐证",
    "代充/成品号违反平台条款，有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2322,7 +2322,7 @@ const SITES = [
    "运营年限、ICP备案与第三方口碑未核实",
    "代充/成品号违反平台条款，有封号风险（封号不在质保范围）"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2348,7 +2348,7 @@ const SITES = [
    "运营年限、ICP备案与第三方口碑未核实",
    "代充/成品号违反平台条款，有封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2375,7 +2375,7 @@ const SITES = [
    "账号封禁不在质保范围内",
    "第三方口碑未核实"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2402,7 +2402,7 @@ const SITES = [
    "买卖账号/代充违反平台条款有封号风险",
    "低价款多为短质保或成品号，下单前须核对质保范围"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2429,7 +2429,7 @@ const SITES = [
    "买卖账号/合租车位违反平台条款有封号风险",
    "部分商品只保首登/只保开通"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2450,7 +2450,7 @@ const SITES = [
    "第三方代充/成品号违反平台条款有封号风险",
    "质保期内掉会员退款扣20%服务费后按天折算"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2476,7 +2476,7 @@ const SITES = [
    "非官方渠道，订阅开通违反平台条款有封号/掉订阅风险",
    "个人小店，无第三方口碑证据"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2507,7 +2507,7 @@ const SITES = [
    "非官方渠道，买卖账号违反平台条款有封号风险",
    "成品号仅保首次登录"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2520,7 +2520,7 @@ const SITES = [
   "pricing": "首页未公开具体倍率；awesome-ai-proxy收录区间GPT 0.02x~0.8x、Claude 0.33x~8x、Gemini 0.5x~6.5x",
   "pay": "",
   "risks": "RelaySwitch关停名单转述：2026-07-31起曾通知关闭海外模型调用、要求迁移，有用户要求退套餐费结果未见报道；站点2026-12-19首页仍能打开。另有yunwuai.cc大量推广文与本站域名不同，注意辨别仿站/SEO文",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2533,7 +2533,7 @@ const SITES = [
   "pricing": "¥1=$1额度；首页例价GPT-5.5/Codex ¥0.50/¥3.00每1M token、Claude Opus ¥4/¥20、Gemini Pro ¥0.80/¥4.80；a…",
   "pay": "支付宝、微信支付、U-Coins（首页明示）",
   "risks": "未搜到跑路实锤；低价渠道质量需实测",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2546,7 +2546,7 @@ const SITES = [
   "pricing": "¥1=$1基础折算、分组倍率计入模型广场价；awesome区间GPT 0.39x、Claude 0.5x~2.4x、Gemini 0.4x~1.5x；腾讯云实测文称CODEX组0.…",
   "pay": "支付宝，最低充值¥20（首页FAQ）；满¥20可开增值税发票",
   "risks": "未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2559,7 +2559,7 @@ const SITES = [
   "pricing": "首页称按量计费；awesome介绍称定价与最低价中转站相同、注册赠1刀、可开票，具体倍率首页未公开",
   "pay": "",
   "risks": "聚合转发多一层上游，故障与余额风险叠加；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2572,7 +2572,7 @@ const SITES = [
   "pricing": "awesome收录为按次/按量，首页未公开数字",
   "pay": "",
   "risks": "首页直接登录页、无公开价格与模型表，透明度低；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2585,7 +2585,7 @@ const SITES = [
   "pricing": "首页未公开具体价格，称以账户配置为准；awesome区间GPT 0.14x~0.7x、Claude 0.2x~1.8x、Gemini 0.23x~2.4x",
   "pay": "",
   "risks": "未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2598,7 +2598,7 @@ const SITES = [
   "pricing": "按量计费，首页未公开具体倍率；awesome区间GPT 0.16x~2.8x、Claude 0.29x~4.8x、Gemini 0.15x~1x；余额可退、无退款手续费、支持开票",
   "pay": "",
   "risks": "未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2611,7 +2611,7 @@ const SITES = [
   "pricing": "按量计费；awesome区间GPT 0.5x~1x、Claude 0.6x~1.3x、Gemini 2.6x~3x",
   "pay": "",
   "risks": "首页为英文模板页、信息少；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2624,7 +2624,7 @@ const SITES = [
   "pricing": "按量充值包¥100=$100起（1.00￥/$），余额永不过期；Claude Max渠道1.5x、OpenAI默认渠道0.4x（首页明示）",
   "pay": "",
   "risks": "V2EX用户评价价格偏贵、限制客户端；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2637,7 +2637,7 @@ const SITES = [
   "pricing": "首页未公开具体倍率；awesome区间GPT 0.5x~7.2x、Claude 0.75x~30x、Gemini 0.67x~4.38x；未消耗余额可无理由退款",
   "pay": "企业对公转账、增值税专票/普票（首页明示）",
   "risks": "企业向、倍率区间上限高，需看具体分组；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2650,7 +2650,7 @@ const SITES = [
   "pricing": "充值比例标准1.7 CNY:1 USD、累计500 USD后伙伴1.5 CNY:1 USD，分组倍率当前1.00（首页明示）；awesome区间GPT 0.35x~7.5x、Cla…",
   "pay": "",
   "risks": "未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2663,7 +2663,7 @@ const SITES = [
   "pricing": "首页未公开；awesome区间GPT 1x~3.5x、Claude 0.8x~3.5x、Gemini 1x~2.6x",
   "pay": "",
   "risks": "公开信息极少；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2676,7 +2676,7 @@ const SITES = [
   "pricing": "首页未公开；awesome区间GPT 0.6x~3.8x、Claude 0.9x~1.2x、Gemini 0.9x~1.5x",
   "pay": "",
   "risks": "公开信息极少、透明度低；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2689,7 +2689,7 @@ const SITES = [
   "pricing": "按实际使用量计费，首页未公开倍率；awesome区间GPT 0.04x~4x、Claude 0.3x~5.3x、Gemini 0.3x~2.5x",
   "pay": "",
   "risks": "未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2702,7 +2702,7 @@ const SITES = [
   "pricing": "按量计费、余额永不过期、体验版¥0.01起（首页）；awesome区间GPT 0.1x~0.5x、Claude 0.12x~2.25x、Gemini 0.5x",
   "pay": "首页称无需海外支付方式，未明示支付宝/微信",
   "risks": "未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2715,7 +2715,7 @@ const SITES = [
   "pricing": "V2EX自荐帖称GPT渠道限时0.1倍率、人民币计费、价格与24h可用率公开；首页未公开具体数字",
   "pay": "",
   "risks": "新站、运营时间短，预付风险高；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2728,7 +2728,7 @@ const SITES = [
   "pricing": "推广文称1元=1美元Token额度、按官方价1:1、最低1元、新用户送$0.2；首页抓取仅标题与Loading，未在首页核到数字",
   "pay": "推广文称支付宝、微信；首页未核到",
   "risks": "搜索结果大量SEO推广文、口径一致疑似营销稿，数据需登录后实测；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2741,7 +2741,7 @@ const SITES = [
   "pricing": "按实际用量计费，价格以模型广场为准，首页未公开倍率；awesome区间GPT 0.05x~0.7x、Claude 0.2x~1.5x、Gemini 0.2x~0.4x；无注册赠送、…",
   "pay": "",
   "risks": "未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2754,7 +2754,7 @@ const SITES = [
   "pricing": "按量计费；awesome区间GPT 0.24x~0.8x、Claude 0.3x~2x",
   "pay": "",
   "risks": "首页为英文模板页；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2767,7 +2767,7 @@ const SITES = [
   "pricing": "按用量计费、明码标价称见模型列表，首页未公开倍率；awesome以Claude API名收录区间GPT 0.03x~0.35x、Claude 0.07x~3.5x、Gemini 0…",
   "pay": "",
   "risks": "品牌/域名不一致需留意换站；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2780,7 +2780,7 @@ const SITES = [
   "pricing": "按量计费；awesome区间GPT 0.09x~1.5x、Claude 0.2x~0.9x",
   "pay": "",
   "risks": "订阅转API模式上游封号风险；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2793,7 +2793,7 @@ const SITES = [
   "pricing": "首页未公开具体倍率，价格页在runapi.co；awesome区间GPT 0.39x~4x、Claude 0.78x~6x、Gemini 0.7x~4.3x",
   "pay": "",
   "risks": "聚合路由多层上游；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2806,7 +2806,7 @@ const SITES = [
   "pricing": "按量计费；awesome区间GPT 0.16x~0.6x、Claude 0.12x~1.5x、Gemini 0.3x",
   "pay": "",
   "risks": "首页为英文模板页；未搜到跑路实锤",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2821,7 +2821,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "价格为官方原价加充值费，不便宜；无诈骗实锤。首页宣称月 token 量 1100T+、用户 15M+，为自述数据。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2836,7 +2836,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "无诈骗实锤；运营年限较短。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2851,7 +2851,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "无诈骗实锤；原价透传加平台费，价格优势有限。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2866,7 +2866,7 @@ const SITES = [
    "低价聚合转售"
   ],
   "risks": "价格低于官方、低价来源未公开；法律实体不透明（第三方评测）。建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2881,7 +2881,7 @@ const SITES = [
    "聚合转售"
   ],
   "risks": "第三方评测提示充值不可退、独立评价有模型失效与退款慢报告。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2896,7 +2896,7 @@ const SITES = [
    "推理云/聚合"
   ],
   "risks": "偏推理云而非闭源模型转售，Claude/GPT 等闭源旗舰覆盖有限。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2911,7 +2911,7 @@ const SITES = [
    "推理云"
   ],
   "risks": "偏推理云而非闭源模型转售。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2926,7 +2926,7 @@ const SITES = [
    "推理云"
   ],
   "risks": "偏推理云而非闭源模型转售。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2941,7 +2941,7 @@ const SITES = [
    "推理云/聚合"
   ],
   "risks": "促销价变动频繁，引用价格须标注时点。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2956,7 +2956,7 @@ const SITES = [
    "低价多模态聚合"
   ],
   "risks": "价格显著低于官方、低价来源未在首页说明，建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2971,7 +2971,7 @@ const SITES = [
    "低价聚合转售"
   ],
   "risks": "低价为促销口径、可能随时收窄，建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -2986,7 +2986,7 @@ const SITES = [
    "网关/可观测"
   ],
   "risks": "两次易主、维护模式，未来不确定，不建议大额预付。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3001,7 +3001,7 @@ const SITES = [
    "大厂网关"
   ],
   "risks": "大厂背书，风险低；价格为原价加 5%。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3016,7 +3016,7 @@ const SITES = [
    "大厂网关"
   ],
   "risks": "大厂背书，风险低；须有 Vercel 账号。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3031,7 +3031,7 @@ const SITES = [
    "低价中转转售"
   ],
   "risks": "自述靠 pooled bulk account（池化批量账号）转发，低价来源为账号池化，存在上游封号导致中断与违反官方条款的风险；建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3046,7 +3046,7 @@ const SITES = [
    "低价额度包转售"
   ],
   "risks": "额度面值与实付差 90% 以上、再叠加扣费倍率，定价口径易误导；经第三方平台发码。建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3061,7 +3061,7 @@ const SITES = [
    "低价中转转售"
   ],
   "risks": "5 折低价靠融资补贴口径、持续性未明；另售 uncensored 社区模型。建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3076,7 +3076,7 @@ const SITES = [
    "低价上游转售（面向转售商）"
   ],
   "risks": "价格低至官方 5%-30%，文档自述供应来自官方 API 与 Providers 接入的付费订阅池化，存在上游封号/条款风险；充值不可退。建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3109,7 +3109,7 @@ const SITES = [
    "未见ICP备案公示",
    "官网自述没开通全额退、30天质保，未实测"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3122,7 +3122,7 @@ const SITES = [
   "pricing": "公开分组价：充值¥1=$1额度，GPT特惠约0.06x、Plus不降智0.2x、Pro不降智0.3x、官key 0.4x（第三方目录2026-12-15快照，以官网为准）",
   "pay": "支付宝/微信/USDT",
   "risks": "新收录，运营主体/年限未核实；第三方实测（Veridrop 2026-12-13）协议通过但提示 token 计费偏差；低价特惠分组有降智/上游风险，建议小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3135,7 +3135,7 @@ const SITES = [
   "pricing": "官网称限时补贴低至官方价1折、Claude全系约3折、GPT约2折（第三方目录2026-11-11记录，以官网价格页为准）",
   "pay": "支付宝",
   "risks": "新收录，运营主体/年限未核实；Veridrop累计140次检测中位95/100但 token_billing 多次失败提示计费偏差；低价有上游/降智风险，小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3148,7 +3148,7 @@ const SITES = [
   "pricing": "公开价格页与分组接口（13个活跃分组，第三方目录2026-09-03记录）；Grok企业版页面1x、折算约0.14x，以官网为准",
   "pay": "",
   "risks": "新收录，支付方式/运营主体/年限未核全，无独立口碑样本；注意 apikey.fun 与 apikey.fan 双域名，认准官网。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3163,7 +3163,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "新站，运营年限短、无用户口碑样本；条款禁止转售、充值不退款；价格低于官方部分模型存在上游风险。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3178,7 +3178,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "新站，运营主体/年限/退款政策未核实，无独立口碑样本；标价无加价模式可持续性待观察。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3191,7 +3191,7 @@ const SITES = [
   "pricing": "登录后模型广场显示分组倍率（第三方目录 2026-08-29 记录最低 GPT 扶贫约0.01x，以官网为准）",
   "pay": "",
   "risks": "新收录，运营主体/年限/支付方式未核全，无独立口碑样本；极低价扶贫/狂欢分组有降智与上游风险，小额试充。客服 QQ 群/Telegram 公开。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3204,7 +3204,7 @@ const SITES = [
   "pricing": "官网称海外模型低至官网8折、主流9折、封顶不超官网，逐型号价格页实时标价；钱包最低$30起充，虚拟卡开卡$9.9",
   "pay": "支付宝/微信/USDT/USDC",
   "risks": "新收录，自称海外注册公司但主体名称未核实，运营年限/独立口碑未核；余额不支持提现回银行/原路退回（官网 FAQ 明示）；虚拟卡涉及实名与发卡方规则。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3220,7 +3220,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "新收录，运营主体/年限/支付方式/退款政策未核全，无独立口碑样本；价值档极低价有上游/降智风险，建议先小额并用质量档。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3233,7 +3233,7 @@ const SITES = [
   "pricing": "按每百万 token 计费，站内公开各模型单价可与参考价对比；新注册不赠额",
   "pay": "支付宝在线充值（$1/$5/$10/$20/$50 档，余额不过期）",
   "risks": "新站无第三方口碑、主体信息未公示，先小额试充；运营方自荐收录",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3255,7 +3255,7 @@ const SITES = [
    "原号代充需提交 Session/Cookie 凭据，有账号安全风险",
    "成品号售后要求首登连续录屏、无视频不售后，买错不退换"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3268,7 +3268,7 @@ const SITES = [
   "pricing": "站内充值比1:5，第三方目录记录折算 GPT 特价约0.08x、稳定约0.17x（2026-08截图，以官网登录后为准）",
   "pay": "",
   "risks": "新收录，运营主体/年限/支付方式/客服未核全，无独立口碑样本；极低价分组有降智与上游风险，小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3284,7 +3284,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "运营主体 NanoGPT LLC（官网自述）；退款政策/运营年限未核全，模型目录含实验性条目需自行核对。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3316,7 +3316,7 @@ const SITES = [
    "购买跳转外部商城付款，交付售后以商品页为准",
    "第三方代充有平台条款封号风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3329,7 +3329,7 @@ const SITES = [
   "pricing": "公开价格页 www.cctq.ai/pricing；第三方目录记录 GPT 约0.04x~0.3x、Claude 约1x~1.5x（以官网为准），¥1起充",
   "pay": "支付宝",
   "risks": "新收录，运营主体/年限未核全；第三方实测提示个别模型 Token 统计有偏差，小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3345,7 +3345,7 @@ const SITES = [
    "聚合网关"
   ],
   "risks": "新收录，运营主体/年限/独立口碑未核实；条款称预付额度不可退款。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3377,7 +3377,7 @@ const SITES = [
    "需提交账号会话信息（session）开通，有账号安全风险",
    "第三方代充有平台条款封号风险，价格以套餐页为准"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3390,7 +3390,7 @@ const SITES = [
   "pricing": "按量计费，充值 ¥1=$1 额度、支付宝单笔 ¥10–¥2000（第三方目录记录，以官网模型广场为准）；分组倍率低至 0.1x（官网首页自述）",
   "pay": "支付宝",
   "risks": "新收录，个人运营（第三方目录记录），运营年限/独立口碑未核全；低倍率分组稳定性与降智情况需小额试充自测。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3415,7 +3415,7 @@ const SITES = [
   "risks": [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3440,7 +3440,7 @@ const SITES = [
   "risks": [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3465,7 +3465,7 @@ const SITES = [
   "risks": [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3486,7 +3486,7 @@ const SITES = [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。",
    "需提交 Session 开通，有账号安全风险"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3511,7 +3511,7 @@ const SITES = [
   "risks": [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3542,7 +3542,7 @@ const SITES = [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。",
    "境外小店，售后走 WhatsApp，支付与退款保障弱"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3555,7 +3555,7 @@ const SITES = [
   "pricing": "充值 ¥1=¥1 额度按量扣；分组倍率：满血稳定claude 1.25、claude kiro 0.40、满血稳定codex 0.40、特惠codex 0.07（官网公开表）",
   "pay": "支付宝 / TRC20-USDT（¥100 起）",
   "risks": "新收录，运营主体/年限/独立口碑未核全；低倍率分组稳定性与降智需小额试充自测。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3568,7 +3568,7 @@ const SITES = [
   "pricing": "Claude Pro 0.9x、Codex Pro 20x 0.2x、Claude Max 2.1x（运营方 V2EX 帖 2026-12-07）",
   "pay": "支付宝",
   "risks": "新收录，个人运营，运营年限短、独立口碑未核全；小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3581,7 +3581,7 @@ const SITES = [
   "pricing": "按量计费，最低 $1 起充（卡密导航记录，以官网为准）",
   "pay": "支付宝",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3594,7 +3594,7 @@ const SITES = [
   "pricing": "订阅制/按量付费（以官网为准）",
   "pay": "以官网为准",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3607,7 +3607,7 @@ const SITES = [
   "pricing": "公开页未展示具体价格/倍率，称取决于密钥分组（2026-12-25 实测）",
   "pay": "站内充值/订阅购买卡密（公开页未写明具体支付渠道）",
   "risks": "新收录（访客/运营方提交），价格不公开、公开页无客服联系方式，运营年限/口碑未核全；与伍六七API 提交联系方式相同，疑同一运营方。小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3620,7 +3620,7 @@ const SITES = [
   "pricing": "模型广场公开倍率分组 0.03x–1x（如 GPT 福利组 0.03x、Claude kiro 0.05x、Claude MAX 满血 1x，2026-12-25 实测）",
   "pay": "充值渠道购买卡密兑换（公开页未写明具体支付渠道；提交者称微信/支付宝/USDT、最低1元起充）",
   "risks": "新收录（访客/运营方提交），运营年限/独立口碑未核全，低倍率分组稳定性需自测；与北洛API 提交联系方式相同，疑同一运营方。小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3641,7 +3641,7 @@ const SITES = [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。",
    "页面明示全系套餐不保封号，多款商品缺货"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3667,7 +3667,7 @@ const SITES = [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。",
    "支付宝付款另加6.8%手续费，封号不保不退款"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3693,7 +3693,7 @@ const SITES = [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。",
    "需提交 Session JSON，操作不当有账号风险；域名注册参考 2026-04，运营时间短"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3718,7 +3718,7 @@ const SITES = [
   "risks": [
    "新收录，运营主体/年限/独立口碑未核全；第三方代充有平台条款封号风险，价格以官网为准，小额试单。"
   ],
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3731,7 +3731,7 @@ const SITES = [
   "pricing": "最小充值包 $10 到账 $40 额度；如 Claude Opus 5.5 输入 $1.60/输出 $8.00 每1M（官网 2026-12-26）",
   "pay": "银行卡 / 支付宝 / 微信 / 加密货币",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3744,7 +3744,7 @@ const SITES = [
   "pricing": "$1 起充按量计费，新账号送 5M 试用 token，未用余额可无手续费退款（官网 2026-12-26）",
   "pay": "微信 / 支付宝 / USDT / 信用卡",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。域名 2026-04 注册，运营时间短。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3757,7 +3757,7 @@ const SITES = [
   "pricing": "$5 起充按量计费，额度不过期；公开价如 Claude Opus 5.6 $4/$20 每1M（官网 2026-12-26）",
   "pay": "微信 / 支付宝 / 银行卡 / 对公转账",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3770,7 +3770,7 @@ const SITES = [
   "pricing": "$3 起充；公开价 GPT 通道约官方 0.065x、Claude 通道约 0.34x，未用余额可工单退款（官网 2026-12-26）",
   "pay": "以官网充值页为准",
   "risks": "新收录（运营方自荐），运营年限/独立口碑未核全；与同批自荐的 11book、CoderPlan 提交时间相近，疑关联运营。小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3783,7 +3783,7 @@ const SITES = [
   "pricing": "定价页公开单价、按量计费，未用付费额度可申请退款（官网 2026-12-26）",
   "pay": "以官网充值页为准",
   "risks": "新收录（运营方自荐），运营年限/独立口碑未核全；与同批自荐的 Teapot Router、CoderPlan 提交时间相近，疑关联运营。小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3796,7 +3796,7 @@ const SITES = [
   "pricing": "1 元充值=1 美元额度，¥50 起充档；公开倍率如 GPT 0.35x、Claude Sonnet 0.5x，未用额度可原路退款（官网 2026-12-26）",
   "pay": "Stripe 国际卡",
   "risks": "新收录（运营方自荐），运营年限/独立口碑未核全；与同批自荐的 Teapot Router、11book 提交时间相近，疑关联运营。小额试充。无诈骗实锤。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3809,7 +3809,7 @@ const SITES = [
   "pricing": "Claude 实际倍率 1.2x（官方美元价×1.2 收人民币，约官方价 18%）；单笔充值满 ¥100 开通 SVIP 一个月，倍率 0.72x（官网 2026-12-27）",
   "pay": "支付宝、USDT（TRC20/Polygon）",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。高峰期可能返回 credential busy 需重试；主体与退款政策未公开核实。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3827,7 +3827,7 @@ const SITES = [
    }
   ],
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。站内用户评价疑似模板化文案，独立口碑未核；credits 消耗口径下单前看清。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3845,7 +3845,7 @@ const SITES = [
    }
   ],
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。支付正迁移至 Paddle；credits 实际消耗以官网为准。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3863,7 +3863,7 @@ const SITES = [
    }
   ],
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。站内评价头像取自随机头像服务，评价真实性存疑；退款仅限 7 天内未用 credits 并扣手续费。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3881,7 +3881,7 @@ const SITES = [
    }
   ],
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。Pro 含 $20 AI credits，超额口径下单前看清；主体与退款政策未核全。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3904,7 +3904,7 @@ const SITES = [
    }
   ],
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。前沿模型单条消息消耗多 credits，实际额度下单前看清；年付价更低但先月付试用。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3932,7 +3932,7 @@ const SITES = [
    }
   ],
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。需在订单页粘贴 session 登录信息（含 Access Token），切勿外发；站内评价为自备展示、独立口碑未核；主体与 ICP 未公开核实。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3945,7 +3945,7 @@ const SITES = [
   "pricing": "Claude 1.05 倍（官价 $1 ≈ ¥1.05）；注册送 ¥1，首充满 ¥1 再送 ¥9（论坛帖 2026-12-26，官网 SPA 价格登录后核）",
   "pay": "支付宝、微信",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。个人小站、仅支持 Claude 官方客户端；主体与退款政策未公开核实。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  },
@@ -3968,7 +3968,59 @@ const SITES = [
    }
   ],
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。credits 按模型消耗、月度额度不结转；已用部分不退款；主体注册地未核全。",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "PackyAPI",
+  "url": "https://www.packyapi.com/",
+  "cat": "relay",
+  "desc": "Claude/Codex 为主的 API 中转，30+ 模型统一 Key，Claude Code 分 cc-sale/cc/cc-expensive 三组。",
+  "score": 30,
+  "pricing": "充值 ¥1=$1 额度；Claude Code 分组倍率 cc-sale ×0.8、cc ×2.5、cc-expensive ×2.8（第三方核对 2026-12-02，官网登录后核）",
+  "pay": "支付宝、微信、银行卡、USDT/USDC（第三方记录）",
+  "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。第三方横评称低价源于逆向接口，Veridrop Claude 签名通过率 44.7%（103 次，2026-12）；cc 组限 Claude Code、触发环境检查可能封号退款，cc-sale 缓存可能异常。",
+  "verified": "2026-12-29",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "灵眸AI（LMUAI）",
+  "url": "https://api.lmuai.ai/pricing",
+  "cat": "relay",
+  "desc": "Claude/GPT/Gemini API 中转，35 款模型套餐与按量充值，OpenAI 协议接入，可开发票。",
+  "score": 35,
+  "pricing": "套餐 ¥99 起：C-PRO 月卡 ¥699 起、C-MAX 月卡 ¥1190 起、G-PRO 月卡 ¥449 起（官网价格页 2026-12-29）；按量 AWS 渠道 ×1.2、Claude Max 渠道 ×2.4（其自维护横评 2026-12-08）",
+  "pay": "以官网充值页为准，可开发票",
+  "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。其横评为自维护且带邀请码、把自己排第一，价格口径需自行复核；主体与退款政策未公开核实。",
+  "verified": "2026-12-29",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "RuAPI.ai",
+  "url": "https://www.ruapi.ai/nejroseti-api?lng=en",
+  "cat": "aggregator",
+  "desc": "国际 API 聚合网关，50+ 模型（Claude/GPT/Gemini/DeepSeek 等）一 Key 一余额，OpenAI 协议加 Claude/Gemini 原生格式。",
+  "score": 30,
+  "pricing": "按量计费，如 Claude Sonnet 5.5 $2.40/$12.00、Opus 5.5 $4.80/$24.00 每百万 token（官网 2026-12-29）；USDT 5 起充",
+  "pay": "USDT（TRC20/BEP20/TON/Polygon）、境外银行卡",
+  "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。面向俄罗斯市场、只收 USDT 与境外卡；主体注册地与退款政策未核全。",
+  "verified": "2026-12-29",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "codexkey",
+  "url": "https://codexkey.online/",
+  "cat": "aggregator",
+  "desc": "国际 API 网关，83 个模型（Claude/GPT/Gemini/DeepSeek 等）一 Key 共享余额，Anthropic/OpenAI 双兼容，Premium/Cheap 双通道。",
+  "score": 35,
+  "pricing": "按量计费，如 Claude Opus 5.5 $0.88/$4.40、Sonnet 5.5 $0.62/$3.36 每百万 token（官网 2026-12-29）；$1 起充，余额不过期，未用预付可按规则退款",
+  "pay": "银行卡、SBP、加密（USDT/BTC/ETH）",
+  "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。价格显著低于官方、低价来源未公开；官网明示请求转外部供应商且不承诺不存储/不用于训练，勿发敏感数据；主体未核全。",
+  "verified": "2026-12-29",
   "status": "ok",
   "down_days": 0
  }
