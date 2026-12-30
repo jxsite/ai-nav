@@ -1,4 +1,4 @@
-const UPDATED_AT = "2026-12-29";
+const UPDATED_AT = "2026-12-30";
 const SITES = [
  {
   "name": "账号星球（AccountBoy）",
@@ -513,7 +513,7 @@ const SITES = [
   "name": "瑶瑶 yaoyao.chat",
   "url": "https://yaoyao.chat/",
   "cat": "membership",
-  "desc": "中文 AI 会员代充商城（300万粉丝博主运营）：ChatGPT Plus ¥129/月、Claude Pro ¥159/月，充到自己账号。",
+  "desc": "中文 AI 会员代充商城（300万粉丝博主运营）：ChatGPT Plus ¥129/月、Claude Pro ¥149/月，充到自己账号。",
   "score": 65,
   "offers": [
    {
@@ -523,7 +523,7 @@ const SITES = [
    },
    {
     "name": "Claude Pro 代充",
-    "price": 159,
+    "price": 149,
     "currency": "CNY"
    }
   ],
@@ -531,7 +531,7 @@ const SITES = [
    "代充模式（OpenAI/Anthropic 不支持大陆直接付款）",
    "个人 IP 运营，非公司主体"
   ],
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "status": "ok",
   "down_days": 0
  },
@@ -561,11 +561,11 @@ const SITES = [
   "risks": [
    "域名较新，运营时长未知",
    "第三方口碑样本未见，介于拼团合租模式",
-   "连续27天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）"
+   "连续28天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）"
   ],
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "status": "down",
-  "down_days": 27
+  "down_days": 28
  },
  {
   "name": "Follownic",
@@ -622,7 +622,7 @@ const SITES = [
   "offers": [
    {
     "name": "Claude Pro 1个月",
-    "price": 44.81,
+    "price": 43.95,
     "currency": "EUR"
    },
    {
@@ -632,7 +632,7 @@ const SITES = [
    },
    {
     "name": "Claude Max 20x 1个月",
-    "price": 232.72,
+    "price": 307.67,
     "currency": "EUR"
    }
   ],
@@ -1021,11 +1021,11 @@ const SITES = [
    "仅收加密货币，无银行卡支付",
    "账号被封不退款不换号",
    "运营时间与第三方口碑未知",
-   "连续34天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+   "连续35天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
   ],
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "status": "down",
-  "down_days": 34
+  "down_days": 35
  },
  {
   "name": "SubsCheap",
@@ -1095,7 +1095,7 @@ const SITES = [
   "offers": [
    {
     "name": "ChatGPT Plus 1个月",
-    "price": 23.99,
+    "price": 22.99,
     "currency": "USD"
    }
   ],
@@ -1290,7 +1290,7 @@ const SITES = [
    },
    {
     "name": "ChatGPT Go 1个月",
-    "price": 9.48,
+    "price": 8.9,
     "currency": "USD"
    },
    {
@@ -1707,11 +1707,11 @@ const SITES = [
    "仅收加密货币，无主流卡支付",
    "首页起价按 3 个月计，单月价需进商品页确认",
    "运营时间未公开",
-   "连续4天无法访问（2026-12-29 VPS 复核 DNS 失败）"
+   "连续5天无法访问（2026-12-29 VPS 复核 DNS 失败）"
   ],
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "status": "down",
-  "down_days": 4
+  "down_days": 5
  },
  {
   "name": "PayAIwithCrypto",
@@ -2262,11 +2262,11 @@ const SITES = [
    "退款/售后条款未在页面明示",
    "无独立第三方口碑核实",
    "2026-12-12 VPS 复核首页 HTTP 200",
-   "2026-12-20 VPS 复核 DNS 解析失败，连续10天无法访问"
+   "2026-12-20 VPS 复核 DNS 解析失败，连续11天无法访问"
   ],
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "status": "down",
-  "down_days": 10
+  "down_days": 11
  },
  {
   "name": "Admall",
@@ -2461,11 +2461,6 @@ const SITES = [
   "desc": "ChatGPT Plus/Claude Pro/Spotify等订阅低价代开通，邮件交付",
   "score": 40,
   "offers": [
-   {
-    "name": "ChatGPT Plus",
-    "price": 7.99,
-    "currency": "EUR"
-   },
    {
     "name": "Claude Pro",
     "price": 29.99,
@@ -3659,7 +3654,7 @@ const SITES = [
    },
    {
     "name": "Claude Pro 成品号（配全套 IP 环境）",
-    "price": 240,
+    "price": 260,
     "currency": "CNY"
    }
   ],
@@ -4021,6 +4016,71 @@ const SITES = [
   "pay": "银行卡、SBP、加密（USDT/BTC/ETH）",
   "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。价格显著低于官方、低价来源未公开；官网明示请求转外部供应商且不承诺不存储/不用于训练，勿发敏感数据；主体未核全。",
   "verified": "2026-12-29",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "助研算力站（token4research）",
+  "url": "https://token4research.cn",
+  "cat": "relay",
+  "desc": "高校博士团队运营的 Codex/Claude API 中转，官方账号直连，订阅/余额双模式。",
+  "score": 30,
+  "pricing": "充值 ¥1=$1 额度，订阅月度会员 0.18 倍率（V2EX 运营方帖 2026-12-10）；官网称综合约官方价 7%",
+  "pay": "以官网充值页为准",
+  "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。自称稳定运行半年、清华博士运营，未独立核实；低价来源为官方订阅账号池，有封号/限流风险。",
+  "verified": "2026-12-30",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "CodeRelay Hub",
+  "url": "https://coderelayhub.com/",
+  "cat": "relay",
+  "desc": "面向团队的 Claude Code/Codex/Gemini CLI API 中转，一个工作区最多 20 把独立 Key，用量逐条可查。",
+  "score": 35,
+  "pricing": "按量付费无月费，充值 ¥10 起、余额不过期；Claude Sonnet 5.5 输入 ¥9.06/输出 ¥45.31 每百万 token（官网 2026-12-14）；Claude 30 天套餐 ¥946 起",
+  "pay": "微信支付、银行卡",
+  "risks": "新收录，运营年限/独立口碑未核全；小额试充。无诈骗实锤。Claude 模型只支持官方 Claude Code/Desktop 客户端；两级推荐收益（11%+4%）模式需警惕拉人头倾向；主体未核全。充值后 8 天内未用部分可申请退款（官网明示）。",
+  "verified": "2026-12-30",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "AIHubMix",
+  "url": "https://aihubmix.com/",
+  "cat": "aggregator",
+  "desc": "模型聚合 API 平台，500+ 模型一 Key 调用，OpenAI/Claude/Gemini 三协议原生兼容，国内直连。",
+  "score": 45,
+  "pricing": "美元按量计费，价格贴官方牌价（如 Claude Sonnet 5.5 $2/$10 每百万 token，第三方横评 2026-10-26）；支付宝 $1 起充、银行卡 Stripe $15 起",
+  "pay": "支付宝、银行卡（Stripe）、USDC",
+  "risks": "国内聚合站头部、linux.do 讨论量大，但价格不便宜；主体与退款政策未核全；2025-12 曾短暂全站打不开（维护）。小额试充。",
+  "verified": "2026-12-30",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "fal",
+  "url": "https://fal.ai/pricing",
+  "cat": "aggregator",
+  "desc": "国际生成式媒体 API 平台，1500+ 图像/视频/音频/3D 模型一 Key 调用，另租 GPU 算力。",
+  "score": 50,
+  "pricing": "按输出计费：图像约 $0.003–0.15/张、视频按秒计费、H100 GPU $2.49/小时起（官网价格页 2026-12-30）",
+  "pay": "银行卡（预付 credits）",
+  "risks": "以媒体模型为主，非通用 LLM 中转；credits 有有效期、条款称不可退；国内支付不便。",
+  "verified": "2026-12-30",
+  "status": "ok",
+  "down_days": 0
+ },
+ {
+  "name": "Replicate",
+  "url": "https://replicate.com/pricing",
+  "cat": "aggregator",
+  "desc": "国际模型托管平台，数千社区模型与官方模型一 API 调用，可部署自有模型。",
+  "score": 50,
+  "pricing": "按输出或 GPU 秒计费：FLUX 1.1 Pro $0.04/张、H100 $5.49/小时、T4 $0.81/小时（官网价格页 2026-12-30）",
+  "pay": "银行卡（预付/月结）",
+  "risks": "社区模型质量与许可各异；以媒体/开源模型为主；国内支付不便。",
+  "verified": "2026-12-30",
   "status": "ok",
   "down_days": 0
  }
