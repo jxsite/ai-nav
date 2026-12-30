@@ -298,8 +298,8 @@
 - 网址：https://funpay.com/
 - 简介：大型玩家对玩家交易市场，Claude Pro/Max 成品号与代充挂单量大，货款由平台托管、买家确认后才放款给卖家。
 - 在售：Claude Pro 1个月 EUR 43.95
-- 在售：Claude Max 5x 1个月 EUR 155.49
-- 在售：Claude Max 20x 1个月 EUR 308.85
+- 在售：Claude Max 5x 1个月 EUR 154.02
+- 在售：Claude Max 20x 1个月 EUR 311.44
 - 风险提示：['卖家制，价格与账号质量因卖家而异，下单前需核对卖家评分与年限', '部分为共享/租赁号；Anthropic 不允许账号转售，存在封号风险', '价格为多卖家挂单价，随卖家变动']
 - 最近验证：2026-12-31
 
@@ -589,7 +589,7 @@
 - 网址：https://mengzeshop.com/
 - 简介：ChatGPT/Claude/Gemini等AI会员双店实时比价与下单导航，链动小铺与16688担保交易
 - 在售：ChatGPT Plus ¥55
-- 在售：Claude Pro/Max ¥154.98
+- 在售：Claude Pro/Max ¥291.2
 - 风险提示：['本站仅作选品导航不经手付款，售后以原店条款为准', '买卖账号/代充违反平台条款有封号风险', '低价款多为短质保或成品号，下单前须核对质保范围']
 - 最近验证：2026-12-31
 
@@ -842,7 +842,7 @@
 - 网址：https://groupaitools.com/
 - 简介：印度拼单平台，170+ AI/SEO 工具共享席位，ChatGPT Plus ₹399/月、Claude ₹999/月，UPI 支付，48小时退款。
 - 在售：ChatGPT Plus（共享席位） INR 399
-- 在售：Claude AI（共享席位） INR 999
+- 在售：Claude AI（共享席位） INR 699
 - 在售：Perplexity Pro（共享席位） INR 399
 - 风险提示：['共享席位，违反 OpenAI/Anthropic 账号条款，有封号风险', '印度本地支付为主，国内用户支付不便']
 - 最近验证：2026-12-31
