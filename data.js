@@ -627,12 +627,12 @@ const SITES = [
    },
    {
     "name": "Claude Max 5x 1个月",
-    "price": 155.49,
+    "price": 154.02,
     "currency": "EUR"
    },
    {
     "name": "Claude Max 20x 1个月",
-    "price": 308.85,
+    "price": 311.44,
     "currency": "EUR"
    }
   ],
@@ -962,7 +962,7 @@ const SITES = [
    },
    {
     "name": "Claude AI（共享席位）",
-    "price": 999,
+    "price": 699,
     "currency": "INR"
    },
    {
@@ -2388,7 +2388,7 @@ const SITES = [
    },
    {
     "name": "Claude Pro/Max",
-    "price": 154.98,
+    "price": 291.2,
     "currency": "CNY"
    }
   ],
